@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f9edff">
+  <meta name="description" content="Seven days on a deserted island. Manage your resources and find a way home.">
+  <meta property="og:title" content="Can you survive?">
+  <meta property="og:description" content="Seven days on a deserted island. Manage your resources and find a way home.">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="GameBites">
+  <meta property="og:image" content="https://ruslanty.github.io/gamebites/og/survival.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="A colorful island with mountains, a signal flag and waves.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Can you survive?">
+  <meta name="twitter:description" content="Seven days on a deserted island. Manage your resources and find a way home.">
+  <meta name="twitter:image" content="https://ruslanty.github.io/gamebites/og/survival.png">
+  <meta name="twitter:image:alt" content="A colorful island with mountains, a signal flag and waves.">
+  <title>Can you survive? · GameBites</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="stylesheet" href="src/styles.css">
+  <script defer src="src/content.js"></script>
+  <script defer src="src/game.js"></script>
+  <script defer src="src/survival-content.js"></script>
+  <script defer src="src/survival-game.js"></script>
+  <script defer src="src/share.js"></script>
+  <script defer src="src/survival-app.js"></script>
+  <link rel="canonical" href="https://ruslanty.github.io/gamebites/survival.html">
+</head>
+<body class="survival-page">
+  <div class="shell">
+    <header class="topbar">
+      <a class="brand" id="brand" href="index.html" aria-label="GameBites"><span class="brand-icon" aria-hidden="true">#</span> Game<span class="brand-dot">Bites</span></a>
+      <nav class="language-switch" id="languages" aria-label="Language">
+        <button type="button" data-lang="en" lang="en" aria-pressed="true">EN</button>
+        <button type="button" data-lang="lv" lang="lv" aria-pressed="false">LV</button>
+        <button type="button" data-lang="ru" lang="ru" aria-pressed="false">RU</button>
+      </nav>
+    </header>
+    <main id="game" class="game" aria-labelledby="screen-title">
+      <section class="hero">
+        <h1 id="screen-title">Can you survive?</h1>
+        <p>Seven days on a deserted island. Manage your resources and find a way home.</p>
+      </section>
+    </main>
+  </div>
+  <div class="toast" id="toast" role="status" hidden></div>
+  <dialog id="share-dialog" class="share-dialog" aria-labelledby="dialog-title">
+    <h2 id="dialog-title"></h2>
+    <textarea id="share-value" rows="5" readonly aria-labelledby="dialog-title"></textarea>
+    <button id="close-dialog" class="button secondary" type="button">Close</button>
+  </dialog>
+  <noscript>This game needs JavaScript. / Spēlei nepieciešams JavaScript. / Для игры нужен JavaScript.</noscript>
+</body>
+</html>
